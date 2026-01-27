@@ -1,33 +1,145 @@
-![MasterHead](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c83c004e-1370-4756-88e5-4071de797088/dgdq8br-09cc7ad6-a021-47a5-b0e0-917b12b0f7a7.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2M4M2MwMDRlLTEzNzAtNDc1Ni04OGU1LTQwNzFkZTc5NzA4OFwvZGdkcThici0wOWNjN2FkNi1hMDIxLTQ3YTUtYjBlMC05MTdiMTJiMGY3YTcuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tqRMtE-b2QiI2nnefNxSDMJvZCcYqFmq2ccg_Xfzqb8)
-<h1 align="center">Hi 👋, I'm vrushibh patel</h1>
-<h3 align="center">A passionate developer from India</h3>
-<img align="right" width="400" src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/06f21a161921919.63cd7887d0a70.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vrushibh&label=Profile%20views&color=0e75b6&style=flat" alt="vrushibh" /> </p>
-
-<p align="left"><a href="https://www.linkedin.com/in/vrushibh-patel-7576261b7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"height="30" width="40" /></a></p>
-
-- 🔭 I’m currently working on **FOOD ORDERING WEBSITE(MERN)**
-
-- 🌱 I’m currently learning **MERN,NEXT-js**
-
-- 💬 Ask me about **MERN**
-
-- 📫 How to reach me **rishibh.bhalodiya@gmail.com**
-
-- ⚡ Fun fact **I am Funny**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/vrushibh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vrushibh" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/vrushibh-patel-7576261b7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"height="30" width="40" /></a>
-<a href="https://fb.com/vrushibh.Patel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="vrushibh patel" height="30" width="40" /></a>
-<a href="https://instagram.com/vrushibh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vrushibh" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=300&section=header&text=VRUSHIBH%20PATEL&fontSize=80&fontColor=00f2ff&animation=twinkling&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER%20|%20AUTOMATION%20EXPERT&descAlignY=60&descSize=20" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=28&pause=1000&color=00F2FF&center=true&vCenter=true&width=600&lines=REACT+MASTER;AUTOMATION+ARCHITECT;MERN+STACK+EXPERT" alt="Typing SVG" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vrushibh&show_icons=true&locale=en&layout=compact" alt="vrushibh" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vrushibh&show_icons=true&locale=en" alt="vrushibh" /></p>
+### 🟢 [ SYSTEM_STATUS ]
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Main_Frame-Online-00f2ff?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Current_Task-Scaling_At_Dvij-blue?style=for-the-badge&logo=react&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Next_Mission-Odoo_Evolution-ff8c00?style=for-the-badge&logo=odoo&logoColor=white&labelColor=000000" />
+</p>
+
+---
+
+### 🧬 [ CORE_MATRIX ]
+
+<table align="center" width="100%" style="border-collapse: collapse; border: none;">
+  <tr>
+    <td width="55%" valign="top" style="border: none;">
+      <h4>>_ User_Credentials</h4>
+      <code><b>IDENTITY:</b> VRUSHIBH PATEL</code><br>
+      <code><b>ROLE:</b> FULL-STACK ENGINEER</code><br>
+      <code><b>EXPERTISE:</b> REACT / AUTOMATION / ERP</code><br>
+      <code><b>LOCATION:</b> INDIA [ASIA/KOLKATA]</code>
+      <br><br>
+      <h4 id="mission-brief">>_ Mission_Brief</h4>
+      <p>I engineer high-fidelity digital ecosystems using the <b>MERN stack</b> and custom <b>automation architectures</b>. Currently bridging the gap between imagination and execution at <b>Dvij Infotech</b>, focusing on scalable frontend and optimized workflows.</p>
+    </td>
+    <td width="45%" align="center" style="border: none;">
+      <img src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/06f21a161921919.63cd7887d0a70.gif" width="280" style="border-radius: 20px; box-shadow: 0 0 20px #00f2ff;"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛡️ [ STRATEGIC_OBJECTIVE: ODOO_INTERNSHIP ]
+
+<table align="center" width="100%">
+  <tr>
+    <td align="left">
+      <b>Status:</b> Scheduled for Deployment<br>
+      <b>Timeline:</b> Commencing April 20, 2026<br>
+      <b>Objective:</b> Master the Odoo framework to architect enterprise-level ERP solutions.
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Stack-Python_%7C_PostgreSQL_%7C_XML_%7C_JS-714B83?style=flat-square&logo=odoo&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ [ WEAPONRY_STORAGE ]
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,py,js,html,css,git,linux,c&theme=dark" />
+</div>
+
+<br>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center"><b>⚔️ STRENGTH</b></td>
+    <td align="center"><b>🏹 DEXTERITY</b></td>
+    <td align="center"><b>🧠 INTELLIGENCE</b></td>
+  </tr>
+  <tr>
+    <td align="center">React / Next.js / UI-UX</td>
+    <td align="center">Automation / Python / Ops</td>
+    <td align="center">Full Stack Architecture / Logic</td>
+  </tr>
+</table>
+
+---
+
+### 🚀 [ PROJECT_ARCHIVE ]
+<p id="project-archive"></p>
+
+| Project Name | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **SmartCapture** | Advanced screen capture & automation tool for developers. | React, Node.js, Python |
+| **Food Ordering App** | Fully featured MERN stack application with secure payments. | MongoDB, Express, React, Node |
+| **ERP Automation** | Custom automation modules for business process optimization. | Python, Selenium, Odoo |
+| **Portfolio Pro** | This high-tech GitHub profile and web portfolio. | HTML/CSS, JS, SVG APIs |
+
+---
+
+### 🌱 [ LEARNING_ROADMAP ]
+
+*   🛰️ **Odoo Framework:** Mastering ERP development and module customization.
+*   ⚡ **Advanced Next.js:** Deep dive into Server Components and Edge Functions.
+*   🤖 **AI Integration:** Implementing LLMs and AI agents into web applications.
+*   ☁️ **Microservices:** Understanding scalable backend infrastructure.
+
+---
+
+### 📊 [ NEURAL_METRICS ]
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=vrushibh&show_icons=true&locale=en&layout=compact&theme=vision-friendly-dark&hide_border=true&title_color=00f2ff&icon_color=00f2ff&text_color=ffffff&bg_color=000000" alt="top langs" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vrushibh&show_icons=true&locale=en&theme=vision-friendly-dark&hide_border=true&title_color=00f2ff&icon_color=00f2ff&text_color=ffffff&bg_color=000000" alt="stats" />
+</p>
+
+---
+
+### 🕹️ [ RETRO_ARCADE ]
+*Ready for a quick break? Click to play in your browser:*
+
+<p align="center">
+<a href="https://playsnake.org/"><img src="https://img.shields.io/badge/PLAY-SNAKE-brightgreen?style=for-the-badge&logo=gameloft" /></a>
+<a href="https://2048game.com/"><img src="https://img.shields.io/badge/PLAY-2048-orange?style=for-the-badge&logo=gameandwatch" /></a>
+<a href="https://minesweeper.online/"><img src="https://img.shields.io/badge/PLAY-MINESWEEPER-red?style=for-the-badge&logo=minesweeper" /></a>
+</p>
+
+---
+
+### 📡 [ UPLINK_CORE ]
+<p id="uplink-core"></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vrushibh-patel-7576261b7"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000" /></a>
+  <a href="https://instagram.com/vrushibh"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000" /></a>
+  <a href="mailto:rishibh.bhalodiya@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000" /></a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=Coding%20is%20not%20just%20logic,%20it's%20an%20art%20of%20solving%20chaos." />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00f2ff&height=100&section=footer"/>
+</p>
+
+<div align="center">
+  <code>⚡ SYSTEM_SEQUENCE_COMPLETED_[OK]</code>
+</div>
