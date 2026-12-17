@@ -1,0 +1,88 @@
+<svg width="900" height="332" viewBox="0 0 900 332" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#714B67" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C9BEF0" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#71639E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17111C"/>
+      <stop offset="100%" stop-color="#100C14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Engineering Workflow with Smooth Flowing Light Beam -->
+  <rect x="1" y="1" width="548" height="174" rx="18" fill="url(#cardSurface)" stroke="#714B67" stroke-opacity="0.45"/>
+  <text x="26" y="34" fill="#9E92BA" font-family="ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="1.2">ROOT-CAUSE WORKFLOW</text>
+  <text x="26" y="58" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="600">How Every Bug Fix Ships</text>
+
+  <!-- Smooth Bezier Track -->
+  <path id="flowPath" d="M 65 114 C 145 78, 200 144, 275 114 C 350 84, 405 144, 485 114" stroke="#714B67" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+  <!-- Continuous Flowing Energy Beam -->
+  <path d="M 65 114 C 145 78, 200 144, 275 114 C 350 84, 405 144, 485 114" stroke="url(#beamGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="70 390" fill="none">
+    <animate attributeName="stroke-dashoffset" from="460" to="0" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- 4 Clean Nodes -->
+  <circle cx="65" cy="114" r="7" fill="#1C1422" stroke="#71639E" stroke-width="2"/>
+  <text x="65" y="142" text-anchor="middle" fill="#D7CFF0" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">UI Repro</text>
+
+  <circle cx="205" cy="118" r="7" fill="#1C1422" stroke="#714B67" stroke-width="2"/>
+  <text x="205" y="142" text-anchor="middle" fill="#D7CFF0" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">Trace Producer</text>
+
+  <circle cx="345" cy="110" r="7" fill="#1C1422" stroke="#71639E" stroke-width="2"/>
+  <text x="345" y="142" text-anchor="middle" fill="#D7CFF0" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">ORM / SQL</text>
+
+  <circle cx="485" cy="114" r="7" fill="#714B67" stroke="#C9BEF0" stroke-width="2"/>
+  <text x="485" y="142" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="700">Live SaaS</text>
+
+  <!-- Card 2: Current Focus -->
+  <rect x="565" y="1" width="334" height="174" rx="18" fill="url(#cardSurface)" stroke="#71639E" stroke-opacity="0.45"/>
+  <text x="590" y="34" fill="#9E92BA" font-family="ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="1.2">CURRENT STACK</text>
+  <text x="590" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="700">Odoo Core &amp; Web</text>
+  <text x="590" y="88" fill="#B8ADD9" font-family="-apple-system, sans-serif" font-size="13">Python · PostgreSQL · OWL · QWeb</text>
+
+  <!-- Smooth Animated Wave -->
+  <path d="M 590 132 Q 630 112, 670 132 T 750 132 T 830 132 T 874 132" stroke="#714B67" stroke-opacity="0.4" stroke-width="2" fill="none"/>
+  <path d="M 590 132 Q 630 112, 670 132 T 750 132 T 830 132 T 874 132" stroke="#A99CD3" stroke-width="2" stroke-dasharray="55 240" stroke-linecap="round" fill="none">
+    <animate attributeName="stroke-dashoffset" from="295" to="0" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Card 3: Selected Builds -->
+  <rect x="1" y="191" width="442" height="140" rx="18" fill="url(#cardSurface)" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="26" y="222" fill="#9E92BA" font-family="ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="1.2">SELECTED BUILDS</text>
+  <text x="26" y="252" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Odoo Open-Source ERP</text>
+  <text x="220" y="252" fill="#8C80A8" font-family="-apple-system, sans-serif" font-size="13">ORM, Localization &amp; SaaS Fixes</text>
+  <text x="26" y="279" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">SmartCapture</text>
+  <text x="220" y="279" fill="#8C80A8" font-family="-apple-system, sans-serif" font-size="13">Screen &amp; Dev Automation</text>
+  <text x="26" y="306" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">MERN &amp; ERP Tools</text>
+  <text x="220" y="306" fill="#8C80A8" font-family="-apple-system, sans-serif" font-size="13">Food Platform • Workflow Bots</text>
+
+  <!-- Card 4: Full Stack Pills -->
+  <rect x="459" y="191" width="440" height="140" rx="18" fill="url(#cardSurface)" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="484" y="222" fill="#9E92BA" font-family="ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="1.2">TECHNOLOGIES</text>
+
+  <rect x="484" y="238" width="80" height="28" rx="8" fill="#241928" stroke="#714B67"/>
+  <text x="524" y="256" text-anchor="middle" fill="#EAE4F7" font-family="ui-monospace, monospace" font-size="12">Python</text>
+
+  <rect x="574" y="238" width="106" height="28" rx="8" fill="#241928" stroke="#71639E"/>
+  <text x="627" y="256" text-anchor="middle" fill="#EAE4F7" font-family="ui-monospace, monospace" font-size="12">PostgreSQL</text>
+
+  <rect x="690" y="238" width="90" height="28" rx="8" fill="#241928" stroke="#714B67"/>
+  <text x="735" y="256" text-anchor="middle" fill="#EAE4F7" font-family="ui-monospace, monospace" font-size="12">Odoo ORM</text>
+
+  <rect x="790" y="238" width="84" height="28" rx="8" fill="#241928" stroke="#71639E"/>
+  <text x="832" y="256" text-anchor="middle" fill="#EAE4F7" font-family="ui-monospace, monospace" font-size="12">OWL / XML</text>
+
+  <rect x="484" y="278" width="74" height="28" rx="8" fill="#1B1420" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="521" y="296" text-anchor="middle" fill="#C7BDD9" font-family="ui-monospace, monospace" font-size="12">React</text>
+
+  <rect x="568" y="278" width="84" height="28" rx="8" fill="#1B1420" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="610" y="296" text-anchor="middle" fill="#C7BDD9" font-family="ui-monospace, monospace" font-size="12">Next.js</text>
+
+  <rect x="662" y="278" width="84" height="28" rx="8" fill="#1B1420" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="704" y="296" text-anchor="middle" fill="#C7BDD9" font-family="ui-monospace, monospace" font-size="12">Node.js</text>
+
+  <rect x="756" y="278" width="86" height="28" rx="8" fill="#1B1420" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="799" y="296" text-anchor="middle" fill="#C7BDD9" font-family="ui-monospace, monospace" font-size="12">MongoDB</text>
+</svg>
