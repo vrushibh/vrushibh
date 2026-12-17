@@ -1,0 +1,82 @@
+<svg width="900" height="280" viewBox="0 0 900 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17111C"/>
+      <stop offset="100%" stop-color="#100C14"/>
+    </linearGradient>
+    <linearGradient id="vBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#714B67" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D4CCF0" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#71639E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#71639E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#71639E" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#71639E" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="codeClip">
+      <rect x="427" y="1" width="472" height="278" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left Card: Career Timeline -->
+  <rect x="1" y="1" width="410" height="278" rx="18" fill="url(#surface)" stroke="#714B67" stroke-opacity="0.45"/>
+  <text x="28" y="34" fill="#9E92BA" font-family="ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="1.2">EXPERIENCE TIMELINE</text>
+
+  <!-- Timeline Vertical Track & Moving Pulse -->
+  <line x1="40" y1="78" x2="40" y2="196" stroke="#714B67" stroke-opacity="0.45" stroke-width="2"/>
+  <line x1="40" y1="78" x2="40" y2="196" stroke="url(#vBeam)" stroke-width="2.5" stroke-dasharray="36 120" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="156" to="0" dur="3s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Milestone 1: Odoo -->
+  <circle cx="40" cy="78" r="10" fill="#714B67" fill-opacity="0.3">
+    <animate attributeName="r" values="7;12;7" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="40" cy="78" r="5.5" fill="#D4CCF0" stroke="#714B67" stroke-width="2"/>
+
+  <text x="64" y="76" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">Odoo</text>
+  <rect x="122" y="60" width="136" height="22" rx="6" fill="#241928" stroke="#714B67" stroke-opacity="0.7"/>
+  <text x="190" y="75" text-anchor="middle" fill="#D4CCF0" font-family="ui-monospace, monospace" font-size="10.5">May 2026 – Present</text>
+
+  <text x="64" y="100" fill="#BFB3DC" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="500">Software Engineer</text>
+  <text x="64" y="121" fill="#8C80A8" font-family="-apple-system, sans-serif" font-size="12">Open-Source ERP · ORM · PostgreSQL · OWL · Sentry</text>
+
+  <!-- Milestone 2: Dvij Infotech -->
+  <circle cx="40" cy="196" r="5.5" fill="#17111C" stroke="#71639E" stroke-width="2"/>
+  <text x="64" y="194" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700">Dvij Infotech</text>
+  <rect x="184" y="178" width="76" height="22" rx="6" fill="#1B1420" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="222" y="193" text-anchor="middle" fill="#9E92BA" font-family="ui-monospace, monospace" font-size="10.5">Previous</text>
+
+  <text x="64" y="218" fill="#BFB3DC" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="500">Full-Stack &amp; Automation Developer</text>
+  <text x="64" y="239" fill="#8C80A8" font-family="-apple-system, sans-serif" font-size="12">MERN Stack · React · Node.js · Workflow Automation</text>
+
+  <!-- Right Card: Odoo Dark Glass __manifest__.py -->
+  <g clip-path="url(#codeClip)">
+    <rect x="427" y="1" width="472" height="278" rx="18" fill="url(#surface)"/>
+    <rect x="427" y="0" width="472" height="54" fill="url(#scanGrad)">
+      <animate attributeName="y" values="-54;280" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="427" y="1" width="472" height="278" rx="18" stroke="#71639E" stroke-opacity="0.45"/>
+
+  <!-- Editor Header Bar -->
+  <line x1="428" y1="42" x2="898" y2="42" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <circle cx="450" cy="22" r="4.5" fill="#714B67"/>
+  <circle cx="466" cy="22" r="4.5" fill="#71639E"/>
+  <circle cx="482" cy="22" r="4.5" fill="#4A3D58"/>
+  <text x="504" y="26" fill="#9E92BA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">vrushibh_patel/__manifest__.py</text>
+
+  <!-- Manifest Code -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">
+    <text x="452" y="72" fill="#8F8F8F">{</text>
+    <text x="472" y="96"><tspan fill="#A99CD3">'name'</tspan><tspan fill="#8F8F8F">: </tspan><tspan fill="#FFFFFF">'Vrushibh Patel'</tspan><tspan fill="#8F8F8F">,</tspan></text>
+    <text x="472" y="120"><tspan fill="#A99CD3">'company'</tspan><tspan fill="#8F8F8F">: </tspan><tspan fill="#FFFFFF">'Odoo'</tspan><tspan fill="#8F8F8F">,</tspan></text>
+    <text x="472" y="144"><tspan fill="#A99CD3">'focus'</tspan><tspan fill="#8F8F8F">: [</tspan></text>
+    <text x="492" y="168" fill="#D4CCF0">'Root-Cause Debugging (No Band-Aids)'<tspan fill="#8F8F8F">,</tspan></text>
+    <text x="492" y="192" fill="#D4CCF0">'Odoo ORM, PostgreSQL &amp; Live SaaS'<tspan fill="#8F8F8F">,</tspan></text>
+    <text x="492" y="216" fill="#D4CCF0">'Clean Peer-Reviewed Git Craft'<tspan fill="#8F8F8F">,</tspan></text>
+    <text x="472" y="240" fill="#8F8F8F">],</text>
+    <text x="472" y="262"><tspan fill="#A99CD3">'installable'</tspan><tspan fill="#8F8F8F">: </tspan><tspan fill="#C9BEF0">True</tspan><tspan fill="#8F8F8F">,</tspan>   <tspan fill="#8F8F8F">}</tspan></text>
+  </g>
+</svg>
